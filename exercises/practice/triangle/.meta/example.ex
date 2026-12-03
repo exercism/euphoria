@@ -11,7 +11,7 @@ public function is_equilateral(sequence sides)
     return 0
   end if
   return sorted[1] = sorted[2] and sorted[2] = sorted[3] and sorted[3] = sorted[1]
-end function 
+end function
 
 public function is_isosceles(sequence sides)
   sequence sorted = sort(sides)
