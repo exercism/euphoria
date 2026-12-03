@@ -13,7 +13,7 @@ put(ORBITAL_RATIOS, "Uranus", 84.016846)
 put(ORBITAL_RATIOS, "Neptune", 164.79132)
 
 
-public function ageOn(sequence planet, integer seconds) 
+public function ageOn(sequence planet, integer seconds)
   if not has(ORBITAL_RATIOS, planet) then
     return 0
   end if
