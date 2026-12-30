@@ -25,7 +25,7 @@ function is_prime ( integer number )
   if number <= 1 then
     return 0
   end if
-  
+
   if number = 2 then
     return 1
   end if

@@ -1,6 +1,6 @@
 include std/sequence.e
 
-public function rows(integer count) 
+public function rows(integer count)
   sequence results = {}
 
   for i = 1 to count do
