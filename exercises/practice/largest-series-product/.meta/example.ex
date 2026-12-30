@@ -1,5 +1,5 @@
 include std/convert.e
-include std/regex.e as re   
+include std/regex.e as re
 include std/sequence.e
 
 public function largestProduct(sequence digits, integer span)
