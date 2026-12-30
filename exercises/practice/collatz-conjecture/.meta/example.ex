@@ -9,7 +9,7 @@ public function steps(integer n)
     if mod(n, 2) = 0 then
       c = c + 1
       n = n / 2
-    else 
+    else
       c = c + 1
       n = n * 3 + 1
     end if
