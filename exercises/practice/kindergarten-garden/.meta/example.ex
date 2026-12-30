@@ -18,7 +18,7 @@ function parse(sequence diagram)
   sequence rows = split(diagram, "\n")
   for i = 1 to length(rows) do
     rows[i] = apply(split(rows[i], ""), routine_id("plant_label"), {})
-  end for 
+  end for
 
   return rows
 end function
